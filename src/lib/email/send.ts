@@ -26,7 +26,7 @@ export async function sendEmail(input: {
     html: input.html
   });
 
-  if (response.success) {
+  if (!response.success) {
     return { ok: false, error: "Email could not be sent.", code: "send_failed" };
   }
 
